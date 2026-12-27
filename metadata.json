@@ -1,0 +1,6 @@
+{
+  "name": "Cloak Studio",
+  "description": "Client-side image redaction studio and text/code secret sanitizer with floating bottom tool dock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
